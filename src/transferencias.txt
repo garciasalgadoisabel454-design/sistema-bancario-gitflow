@@ -14,3 +14,11 @@ AUDITORÍA BÁSICA DE TRANSFERENCIAS
 - Registrar el valor transferido.
 - Registrar la fecha de la operación.
 ========================================
+========================================
+AUDITORÍA AVANZADA DE TRANSFERENCIAS
+
+- Verificar que ambas cuentas existan.
+- Validar que exista saldo suficiente.
+- Registrar el usuario que realizó la operación.
+- Registrar el estado final de la transferencia.
+========================================
