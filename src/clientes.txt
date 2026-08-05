@@ -22,3 +22,7 @@ VALIDACIONES AVANZADAS DE CLIENTES
 - Validar longitud mínima del nombre.
 - Confirmar que todos los campos obligatorios estén completos.
 ========================================
+
+AJUSTE B2
+
+Validación realizada por el desarrollador B.
