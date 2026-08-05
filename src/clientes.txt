@@ -14,3 +14,11 @@ VALIDACIONES BÁSICAS DE CLIENTES
 - El correo debe contener el símbolo @.
 - El teléfono debe tener diez dígitos.
 ========================================
+========================================
+VALIDACIONES AVANZADAS DE CLIENTES
+
+- No permitir clientes duplicados.
+- Verificar formato correcto del correo.
+- Validar longitud mínima del nombre.
+- Confirmar que todos los campos obligatorios estén completos.
+========================================
