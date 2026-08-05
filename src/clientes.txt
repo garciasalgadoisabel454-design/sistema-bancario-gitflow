@@ -5,3 +5,12 @@ MÓDULO DE CLIENTES
 
 Estado:
 En desarrollo
+
+========================================
+VALIDACIONES BÁSICAS DE CLIENTES
+
+- El nombre no puede quedar vacío.
+- El documento debe ser único.
+- El correo debe contener el símbolo @.
+- El teléfono debe tener diez dígitos.
+========================================
