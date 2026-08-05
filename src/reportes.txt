@@ -14,3 +14,11 @@ EXPORTACIÓN BÁSICA DE REPORTES
 - Listado de transferencias.
 - Reporte general del sistema.
 ========================================
+========================================
+FILTROS AVANZADOS DE REPORTES
+
+- Filtrar por fecha.
+- Filtrar por cliente.
+- Filtrar por tipo de operación.
+- Filtrar por estado de la transferencia.
+========================================
