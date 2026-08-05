@@ -5,3 +5,12 @@ MÓDULO DE REPORTES
 
 Estado:
 En desarrollo
+
+========================================
+EXPORTACIÓN BÁSICA DE REPORTES
+
+- Listado de clientes.
+- Listado de cuentas.
+- Listado de transferencias.
+- Reporte general del sistema.
+========================================
