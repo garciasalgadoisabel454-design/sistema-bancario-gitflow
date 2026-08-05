@@ -5,3 +5,12 @@ MÓDULO DE TRANSFERENCIAS
 
 Estado:
 En desarrollo
+
+========================================
+AUDITORÍA BÁSICA DE TRANSFERENCIAS
+
+- Registrar la cuenta de origen.
+- Registrar la cuenta de destino.
+- Registrar el valor transferido.
+- Registrar la fecha de la operación.
+========================================
