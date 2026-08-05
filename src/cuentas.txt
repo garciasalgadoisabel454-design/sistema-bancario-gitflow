@@ -5,3 +5,12 @@ MÓDULO DE CUENTAS
 
 Estado:
 En desarrollo
+
+========================================
+CONTROLES BÁSICOS DE SEGURIDAD
+
+- Crear una cuenta para un cliente.
+- Consultar una cuenta existente.
+- Actualizar la información de una cuenta.
+- Eliminar una cuenta cuando sea necesario.
+========================================
