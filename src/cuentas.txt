@@ -14,3 +14,11 @@ CONTROLES BÁSICOS DE SEGURIDAD
 - Actualizar la información de una cuenta.
 - Eliminar una cuenta cuando sea necesario.
 ========================================
+========================================
+CONTROLES AVANZADOS DE SEGURIDAD
+
+- Validar saldo disponible antes de cualquier operación.
+- Evitar la creación de cuentas duplicadas.
+- Registrar cada modificación realizada.
+- Verificar que la cuenta pertenezca al cliente correcto.
+========================================
